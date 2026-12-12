@@ -1,6 +1,6 @@
 // Gameplay & level preset constants (preserve exported names)
 export const GAME_CONFIG = {
-  arenaRadius: 395,
+  arenaRadius: 410,
   playerSpeed: 5.6,
   tickMs: 16,
 };
